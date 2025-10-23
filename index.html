@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GreenQuest Home Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Poppins', 'sans-serif'],
+            },
+            colors: {
+              'green-dark': '#2E7D32',
+              'green-light': '#A5D6A7',
+              'blue-dark': '#1565C0',
+              'blue-light': '#4FC3F7',
+              'brown-dark': '#8D6E63',
+              'brown-light': '#A1887F',
+              'white': '#FFFFFF',
+            },
+            backgroundImage: {
+              'gradient-green': 'linear-gradient(to right, #2E7D32, #A5D6A7)',
+              'gradient-blue': 'linear-gradient(to right, #1565C0, #4FC3F7)',
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-out',
+              'jump-in': 'jumpIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards',
+              'slide-up': 'slideUp 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards',
+              'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'float': 'float 15s linear infinite',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: 0, transform: 'translateY(10px)' },
+                '100%': { opacity: 1, transform: 'translateY(0)' },
+              },
+              jumpIn: {
+                '0%': { opacity: 0, transform: 'scale(0.8) translateY(20px)' },
+                '80%': { opacity: 1, transform: 'scale(1.05) translateY(0)' },
+                '100%': { transform: 'scale(1)' },
+              },
+              slideUp: {
+                '0%': { transform: 'translateY(100%)' },
+                '100%': { transform: 'translateY(0)' },
+              },
+              float: {
+                '0%': { transform: 'translateY(0px) rotate(0deg)', opacity: 1 },
+                '100%': { transform: 'translateY(-1000px) rotate(720deg)', opacity: 0 },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

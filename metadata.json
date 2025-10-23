@@ -1,0 +1,7 @@
+{
+  "name": "GreenQuest Full Application",
+  "description": "A dynamic and engaging multi-page application for the GreenQuest platform. Features role-based access for students, teachers, and admins, dynamic data management with local storage persistence, and modules for onboarding, learning, tasks, and more.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
